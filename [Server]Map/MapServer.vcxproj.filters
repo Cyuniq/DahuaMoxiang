@@ -1,0 +1,2347 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{98c91a80-056d-4b60-a295-981922cb34b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ObjectFactory">
+      <UniqueIdentifier>{faa10b77-e5f9-4441-b964-224cd63ecbe9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\PackedData">
+      <UniqueIdentifier>{e7531f8c-c871-4676-81da-bda91b81ae51}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Map">
+      <UniqueIdentifier>{aab8b92e-cee6-4748-9f56-a466db5d3a1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem">
+      <UniqueIdentifier>{a2cae6ba-5175-47a0-8974-ac0bc030c540}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Move">
+      <UniqueIdentifier>{f6b7dbee-65fb-4240-87ce-133d04facd0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Item">
+      <UniqueIdentifier>{d15c05ca-6320-4bf0-825f-ddd045b47b23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Item\New">
+      <UniqueIdentifier>{190bf91c-2550-4ed4-8491-19d262fdd134}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Item\Money">
+      <UniqueIdentifier>{0257441b-de1f-447d-8d27-5b2420b71988}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Quest">
+      <UniqueIdentifier>{1212bc7a-eaf1-44e8-b1a0-df27d2c92602}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Quest\NewbieGuide">
+      <UniqueIdentifier>{b6a5621a-7412-4fe1-8004-21db8806c298}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Quest\QuestCommon">
+      <UniqueIdentifier>{ddaaf5ac-2116-4175-8587-03ef218cad5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Quest\QuestCommon\QuestLimit">
+      <UniqueIdentifier>{0ee126e3-cdd1-4916-950f-1dcbb35e0fc1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Quest\QuestCommon\QuestScript">
+      <UniqueIdentifier>{6fa1f424-5e15-432f-987f-d4946e944402}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Quest\QuestCommon\QuestInfo">
+      <UniqueIdentifier>{e55a7615-0f99-47f0-bac0-21db2acd7974}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Quest\QuestCommon\QuestTrigger">
+      <UniqueIdentifier>{cb675c38-2fb7-4a36-995a-d766d18bc9df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Quest\QuestCommon\QuestNpcScript">
+      <UniqueIdentifier>{17b019b5-0b8a-4eee-b1ed-a9f8d98e7ca2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\GridSystem">
+      <UniqueIdentifier>{5c3b2fb5-019b-4be2-a1af-dc5562bbceb6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Mugong">
+      <UniqueIdentifier>{eac02bf8-e616-4a7e-a85b-6cfc6ec70f9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Economy">
+      <UniqueIdentifier>{1f018dd9-8870-4131-a394-7257270b02af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Time">
+      <UniqueIdentifier>{5721159a-d7a6-4ef9-a8cb-5ed12f190d0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Auction">
+      <UniqueIdentifier>{ac47897f-b025-4b32-9228-333f0b11e6b5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Stats">
+      <UniqueIdentifier>{a300b0b9-f2a9-482a-8ec8-27714f089471}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Char">
+      <UniqueIdentifier>{c6f3b705-f2ea-4c70-b7ec-ba2b8f448c4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Party">
+      <UniqueIdentifier>{306c73d7-f896-48f3-92a6-62ab11a18e2a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Party\DistributeWay">
+      <UniqueIdentifier>{3523a754-a7ea-4dcc-aaa8-0fb51a93b15f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Ungijosik">
+      <UniqueIdentifier>{6d24fa9e-d096-46ab-a307-45cd04da4f8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Tactic">
+      <UniqueIdentifier>{8aa97383-60cc-4a2c-a8aa-cdf32c2e3cff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\State">
+      <UniqueIdentifier>{64e626b5-fb10-4e94-adc6-97209c04a3be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Exchange">
+      <UniqueIdentifier>{b3b688c6-7ad2-46e7-8ff7-8284d18f1566}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\StreeStall">
+      <UniqueIdentifier>{e3619ee7-62ed-4f90-bf43-76f5afe1e793}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\PyoGuk">
+      <UniqueIdentifier>{31ff5056-1d33-48d9-a3cd-736d1f14c7c6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\KyungGong">
+      <UniqueIdentifier>{d9bd60b9-976b-41c8-b523-cef8d2af0a9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Friend">
+      <UniqueIdentifier>{e72348ff-12f5-41b9-ac74-1b6073ceaa11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Fame">
+      <UniqueIdentifier>{078c51f4-09e8-4696-a6b9-71c0166653b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Quick">
+      <UniqueIdentifier>{fcd6b458-7cbe-41b4-94a8-4fa262c66fb0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\PKManager">
+      <UniqueIdentifier>{65948fb2-c9ad-43d4-acea-9c2aacf49638}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Channel">
+      <UniqueIdentifier>{5f718576-c68e-477f-b70c-8dd180d71a67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\check">
+      <UniqueIdentifier>{019fbd28-a50f-4347-ac73-56ce149fe541}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\PeaceWarMode">
+      <UniqueIdentifier>{cacb9faf-4373-469e-ae0f-929bb2a895eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Wanted">
+      <UniqueIdentifier>{701c7a5f-d846-4664-b93c-8b814dd30a62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Journal">
+      <UniqueIdentifier>{618ab6b6-d785-4c72-9229-db5672b76348}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\ItemReinforce">
+      <UniqueIdentifier>{a563f49a-33fe-4f5c-a537-55dc49828ad9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\ItemDissolution">
+      <UniqueIdentifier>{904e3968-b107-498c-a792-9642118c1696}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\SocietyActManager">
+      <UniqueIdentifier>{33ea4c71-e0ff-4601-948a-16115bf59485}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Guild">
+      <UniqueIdentifier>{7de6526f-0544-4a1a-a302-51c875a7596a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Guild\GuildUnion">
+      <UniqueIdentifier>{bf4ba051-397e-44e2-af7b-83d5ae0b47da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Guild\GuildWarehouse">
+      <UniqueIdentifier>{350c8829-90a6-4371-85ef-333cf2a75bf8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\ChangeItem">
+      <UniqueIdentifier>{4674dfd5-ae47-43ab-a4b8-62aec9b8a8f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\EventMap">
+      <UniqueIdentifier>{f4a69dbb-f7d8-43a2-88d5-36d99ec4bbfa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\GuildFieldWar">
+      <UniqueIdentifier>{d8fcdfc5-5210-4eba-9d6a-9401a703e1cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\PartyWar">
+      <UniqueIdentifier>{ea86bf6b-ea54-4207-88ad-b15081bf24bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\GuildTournamentMgr">
+      <UniqueIdentifier>{3fa4d2df-b25f-45e6-b098-d17db7939953}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Statistics">
+      <UniqueIdentifier>{1877ccd8-4e31-4d54-ac81-6f0b76d5a1e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\SiegeWarMgr">
+      <UniqueIdentifier>{5d2c61f8-8443-4944-8f3e-d0d3f6c5657a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Jackpot">
+      <UniqueIdentifier>{caa1bd77-af6e-456e-9376-aadc1ff3b832}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\MonSpeech">
+      <UniqueIdentifier>{e4df67fc-891e-4165-8464-ce137379d2df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\WeatherManager">
+      <UniqueIdentifier>{d7c119d1-81ab-423c-94ed-63ba397d2ab3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\SurvivalMode">
+      <UniqueIdentifier>{e94036ad-7691-411b-9822-e5ddb1299baa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\ItemRareness">
+      <UniqueIdentifier>{44e5e4c4-80ce-47fd-abe9-3ea0c77ca0f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\Titan">
+      <UniqueIdentifier>{768d8d4d-2e7b-4bc0-ae25-c14c5dab445c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\BobusangManager">
+      <UniqueIdentifier>{ecb670fc-a5ad-4a5f-84c8-2d9d98520e1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\ItemLimitManager">
+      <UniqueIdentifier>{140d4c50-9a9d-4955-8418-e6112683f4dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\AutoNote">
+      <UniqueIdentifier>{f86609dd-59c9-4b93-b323-578ce1ac4cdc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameSystem\FortWarManager">
+      <UniqueIdentifier>{d58fdac3-5a12-4ca3-8939-94a65130a2b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Module">
+      <UniqueIdentifier>{fbe94411-68eb-4205-8d8b-15dbd68afca2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common">
+      <UniqueIdentifier>{25043979-4d93-4d8d-ba7f-862947b15bc8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Common\TargetList No. 1">
+      <UniqueIdentifier>{fe143481-dc54-418c-9a24-186bd1334fea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill">
+      <UniqueIdentifier>{bf79d107-8f72-42a0-964f-f0345e5b2dcd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\Area">
+      <UniqueIdentifier>{5d51f0b9-2aad-4126-844a-8e4b5195f916}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\SkillObject">
+      <UniqueIdentifier>{ee632e56-03cd-49c5-8850-d31db662821f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\SkillObject\TargetList">
+      <UniqueIdentifier>{4b45568f-2051-4250-a0ff-e96bd58ef479}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\SkillObject\SingleUnit">
+      <UniqueIdentifier>{fc6a3b21-23a6-402a-bfb3-6938d6079ede}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\SkillObject\Terminator">
+      <UniqueIdentifier>{d79d4d65-dec7-4244-9774-b504df1a7aa7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\SkillObject\FirstUnit">
+      <UniqueIdentifier>{38a7de19-8841-4f2d-bfed-ca69b491e8c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\SkillObject\StateUnit">
+      <UniqueIdentifier>{88cd2e4b-05b4-413c-b515-c12fb0230ec4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\SkillObject\AttachUnit">
+      <UniqueIdentifier>{733bd452-413d-4b8e-b234-7376c7bdf7e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\Status">
+      <UniqueIdentifier>{2c48fac1-1c4d-4265-863f-98c090b8c566}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\Attack">
+      <UniqueIdentifier>{8ca1c0d7-5b0c-484e-87a8-889eb71dcdcf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skill\SpecialState">
+      <UniqueIdentifier>{07fecc8d-bad7-4c7c-8d16-7c7f1ea01205}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object">
+      <UniqueIdentifier>{26c47328-aba1-468d-82dc-515585f14110}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\BossMonster">
+      <UniqueIdentifier>{bdf5474c-24a8-421c-8f37-e367919bdb83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object\FieldBossMonster">
+      <UniqueIdentifier>{38d02792-0a29-4db0-a6cb-85ec0f3458f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BattleSystem">
+      <UniqueIdentifier>{945160ff-4f37-4d9d-98c5-82c154175b19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BattleSystem\MunpaField">
+      <UniqueIdentifier>{a8a4c339-019c-4119-af48-9c283a009182}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BattleSystem\BaseBattle">
+      <UniqueIdentifier>{9aa506c5-0ea2-4c7f-9062-1e9a973eebaa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BattleSystem\VimuStreet">
+      <UniqueIdentifier>{62f2fb96-5698-418a-92e5-0d8f0e9213f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BattleSystem\MurimField">
+      <UniqueIdentifier>{c76f62d8-ccec-45ef-ac8c-28f5cde4fe98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BattleSystem\GTournament">
+      <UniqueIdentifier>{f791bee5-f279-4ce6-b159-c4b266d92bb8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BattleSystem\Default">
+      <UniqueIdentifier>{8554ea5d-a680-481b-8f88-dddee88d37d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BattleSystem\SiegeWar">
+      <UniqueIdentifier>{d64928b9-d3c1-463a-a339-172e5361e4c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AI">
+      <UniqueIdentifier>{c6068311-9418-4a3f-8b39-7b5c69132d92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AI\New No. 1">
+      <UniqueIdentifier>{2a9d41da-609f-41ec-8dbf-d24767a2f163}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Condition">
+      <UniqueIdentifier>{f4643579-ddb9-4c4d-94b7-3cd14d623d94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Condition\ConditionObject">
+      <UniqueIdentifier>{1b00ce68-2475-429b-9c86-5ee2072cb24e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EngineLib">
+      <UniqueIdentifier>{114d1eef-5203-4a07-b119-280f38574978}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EngineLib\common No. 1">
+      <UniqueIdentifier>{0e2dd2a4-f989-4507-94f6-b3a0f50ea414}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="EngineLib\func">
+      <UniqueIdentifier>{b088af12-72b6-4c03-8548-817c7a8fc00f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Path">
+      <UniqueIdentifier>{b1f286b5-fb93-4928-a623-71f8319a7521}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Ability">
+      <UniqueIdentifier>{19930f12-3d7b-4452-b67c-e55802010bdd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Suryun">
+      <UniqueIdentifier>{75ebf4ab-ecdb-4192-b93e-b662549e2be1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Suryun\Battle Suryun">
+      <UniqueIdentifier>{e81d7ce7-d3ba-4821-aab0-458795c4a053}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Suryun\SuryunRegen">
+      <UniqueIdentifier>{a0aa81a9-88e7-4582-9460-c0a98e1556bd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CommonNetworkMsgParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapChange.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapDBMsgParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MapNetworkMsgParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MemoryChecker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MHError.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MHFile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OptionManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ServerSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ServerTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UserTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectFactory.cpp">
+      <Filter>Source Files\ObjectFactory</Filter>
+    </ClCompile>
+    <ClCompile Include="DataBlock.cpp">
+      <Filter>Source Files\PackedData</Filter>
+    </ClCompile>
+    <ClCompile Include="DataBlockManager.cpp">
+      <Filter>Source Files\PackedData</Filter>
+    </ClCompile>
+    <ClCompile Include="PackedData.cpp">
+      <Filter>Source Files\PackedData</Filter>
+    </ClCompile>
+    <ClCompile Include="FixedTile.cpp">
+      <Filter>Source Files\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="FixedTileInfo.cpp">
+      <Filter>Source Files\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="MHMap.cpp">
+      <Filter>Source Files\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="Tile.cpp">
+      <Filter>Source Files\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="TileGroup.cpp">
+      <Filter>Source Files\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="TileManager.cpp">
+      <Filter>Source Files\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="PatternNPC.cpp">
+      <Filter>Source Files\GameSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="RegenNPC.cpp">
+      <Filter>Source Files\GameSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="StateNPC.cpp">
+      <Filter>Source Files\GameSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="CharMove.cpp">
+      <Filter>Source Files\GameSystem\Move</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemDrop.cpp">
+      <Filter>Source Files\GameSystem\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="MapItemDrop.cpp">
+      <Filter>Source Files\GameSystem\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="FortWarWareSlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="InventorySlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemContainer.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemManager.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemSlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="MunpaWareSlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="PetInvenSlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="PetWearSlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="PyogukSlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="ShopInvenSlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="ShopItemManager.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="ShopItemSlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="WearSlot.cpp">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClCompile>
+    <ClCompile Include="Purse.cpp">
+      <Filter>Source Files\GameSystem\Item\Money</Filter>
+    </ClCompile>
+    <ClCompile Include="Quest.cpp">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="QuestGroup.cpp">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="QuestManager.cpp">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="QuestMapMgr.cpp">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="QuestRegenMgr.cpp">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="QuestUpdater.cpp">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClCompile>
+    <ClCompile Include="CQuestBase.cpp">
+      <Filter>Source Files\GameSystem\Quest\NewbieGuide</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestEvent.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestLimit.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestLimit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestLimitKind.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestLimit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestLimitKind_Level.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestLimit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestLimitKind_Quest.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestLimit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestScriptLoader.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestScript</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestString.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestScript</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestInfo.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\SubQuestInfo.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestInfo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestCondition.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestExecute.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestExecute_Count.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestExecute_Item.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestExecute_Quest.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestExecute_RandomItem.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestExecute_Time.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestTrigger.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestNpc.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestNpcScript</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestNpcData.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestNpcScript</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestNpcScript.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestNpcScript</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Quest\QuestNpcScriptData.cpp">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestNpcScript</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneralGridTable.cpp">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="Grid.cpp">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="GridSystem.cpp">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="GridTable.cpp">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="GridUnit.cpp">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="MurimGridTable.cpp">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="MugongManager.cpp">
+      <Filter>Source Files\GameSystem\Mugong</Filter>
+    </ClCompile>
+    <ClCompile Include="Economy.cpp">
+      <Filter>Source Files\GameSystem\Economy</Filter>
+    </ClCompile>
+    <ClCompile Include="MHTimeManager.cpp">
+      <Filter>Source Files\GameSystem\Time</Filter>
+    </ClCompile>
+    <ClCompile Include="AuctionContents.cpp">
+      <Filter>Source Files\GameSystem\Auction</Filter>
+    </ClCompile>
+    <ClCompile Include="StatsCalcManager.cpp">
+      <Filter>Source Files\GameSystem\Stats</Filter>
+    </ClCompile>
+    <ClCompile Include="CharacterCalcManager.cpp">
+      <Filter>Source Files\GameSystem\Char</Filter>
+    </ClCompile>
+    <ClCompile Include="CharacterManager.cpp">
+      <Filter>Source Files\GameSystem\Char</Filter>
+    </ClCompile>
+    <ClCompile Include="Party.cpp">
+      <Filter>Source Files\GameSystem\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="PartyManager.cpp">
+      <Filter>Source Files\GameSystem\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="Distribute_Damage.cpp">
+      <Filter>Source Files\GameSystem\Party\DistributeWay</Filter>
+    </ClCompile>
+    <ClCompile Include="Distribute_Random.cpp">
+      <Filter>Source Files\GameSystem\Party\DistributeWay</Filter>
+    </ClCompile>
+    <ClCompile Include="DistributeWay.cpp">
+      <Filter>Source Files\GameSystem\Party\DistributeWay</Filter>
+    </ClCompile>
+    <ClCompile Include="UngijosikManager.cpp">
+      <Filter>Source Files\GameSystem\Ungijosik</Filter>
+    </ClCompile>
+    <ClCompile Include="TacticManager.cpp">
+      <Filter>Source Files\GameSystem\Tactic</Filter>
+    </ClCompile>
+    <ClCompile Include="TacticObject.cpp">
+      <Filter>Source Files\GameSystem\Tactic</Filter>
+    </ClCompile>
+    <ClCompile Include="TacticStartInfo.cpp">
+      <Filter>Source Files\GameSystem\Tactic</Filter>
+    </ClCompile>
+    <ClCompile Include="TaticAbilityInfo.cpp">
+      <Filter>Source Files\GameSystem\Tactic</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectStateManager.cpp">
+      <Filter>Source Files\GameSystem\State</Filter>
+    </ClCompile>
+    <ClCompile Include="ExchangeManager.cpp">
+      <Filter>Source Files\GameSystem\Exchange</Filter>
+    </ClCompile>
+    <ClCompile Include="ExchangeRoom.cpp">
+      <Filter>Source Files\GameSystem\Exchange</Filter>
+    </ClCompile>
+    <ClCompile Include="StreetStall.cpp">
+      <Filter>Source Files\GameSystem\StreeStall</Filter>
+    </ClCompile>
+    <ClCompile Include="StreetStallManager.cpp">
+      <Filter>Source Files\GameSystem\StreeStall</Filter>
+    </ClCompile>
+    <ClCompile Include="PyoGukManager.cpp">
+      <Filter>Source Files\GameSystem\PyoGuk</Filter>
+    </ClCompile>
+    <ClCompile Include="KyungGongInfo.cpp">
+      <Filter>Source Files\GameSystem\KyungGong</Filter>
+    </ClCompile>
+    <ClCompile Include="KyungGongManager.cpp">
+      <Filter>Source Files\GameSystem\KyungGong</Filter>
+    </ClCompile>
+    <ClCompile Include="FriendManager.cpp">
+      <Filter>Source Files\GameSystem\Friend</Filter>
+    </ClCompile>
+    <ClCompile Include="FameManager.cpp">
+      <Filter>Source Files\GameSystem\Fame</Filter>
+    </ClCompile>
+    <ClCompile Include="QuickManager.cpp">
+      <Filter>Source Files\GameSystem\Quick</Filter>
+    </ClCompile>
+    <ClCompile Include="LootingManager.cpp">
+      <Filter>Source Files\GameSystem\PKManager</Filter>
+    </ClCompile>
+    <ClCompile Include="LootingRoom.cpp">
+      <Filter>Source Files\GameSystem\PKManager</Filter>
+    </ClCompile>
+    <ClCompile Include="PKManager.cpp">
+      <Filter>Source Files\GameSystem\PKManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Channel.cpp">
+      <Filter>Source Files\GameSystem\Channel</Filter>
+    </ClCompile>
+    <ClCompile Include="ChannelSystem.cpp">
+      <Filter>Source Files\GameSystem\Channel</Filter>
+    </ClCompile>
+    <ClCompile Include="CheckRoutine.cpp">
+      <Filter>Source Files\GameSystem\check</Filter>
+    </ClCompile>
+    <ClCompile Include="PeaceWarModManager.cpp">
+      <Filter>Source Files\GameSystem\PeaceWarMode</Filter>
+    </ClCompile>
+    <ClCompile Include="WantedInfo.cpp">
+      <Filter>Source Files\GameSystem\Wanted</Filter>
+    </ClCompile>
+    <ClCompile Include="WantedManager.cpp">
+      <Filter>Source Files\GameSystem\Wanted</Filter>
+    </ClCompile>
+    <ClCompile Include="JournalManager.cpp">
+      <Filter>Source Files\GameSystem\Journal</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinforceManager.cpp">
+      <Filter>Source Files\GameSystem\ItemReinforce</Filter>
+    </ClCompile>
+    <ClCompile Include="DissolutionManager.cpp">
+      <Filter>Source Files\GameSystem\ItemDissolution</Filter>
+    </ClCompile>
+    <ClCompile Include="SocietyActManager.cpp">
+      <Filter>Source Files\GameSystem\SocietyActManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Guild.cpp">
+      <Filter>Source Files\GameSystem\Guild</Filter>
+    </ClCompile>
+    <ClCompile Include="GuildManager.cpp">
+      <Filter>Source Files\GameSystem\Guild</Filter>
+    </ClCompile>
+    <ClCompile Include="GuildMark.cpp">
+      <Filter>Source Files\GameSystem\Guild</Filter>
+    </ClCompile>
+    <ClCompile Include="GuildUnion.cpp">
+      <Filter>Source Files\GameSystem\Guild\GuildUnion</Filter>
+    </ClCompile>
+    <ClCompile Include="GuildUnionManager.cpp">
+      <Filter>Source Files\GameSystem\Guild\GuildUnion</Filter>
+    </ClCompile>
+    <ClCompile Include="GuildWarehouse.cpp">
+      <Filter>Source Files\GameSystem\Guild\GuildWarehouse</Filter>
+    </ClCompile>
+    <ClCompile Include="ChangeItemMgr.cpp">
+      <Filter>Source Files\GameSystem\ChangeItem</Filter>
+    </ClCompile>
+    <ClCompile Include="EventMapMgr.cpp">
+      <Filter>Source Files\GameSystem\EventMap</Filter>
+    </ClCompile>
+    <ClCompile Include="GuildFieldWarMgr.cpp">
+      <Filter>Source Files\GameSystem\GuildFieldWar</Filter>
+    </ClCompile>
+    <ClCompile Include="PartyWarMgr.cpp">
+      <Filter>Source Files\GameSystem\PartyWar</Filter>
+    </ClCompile>
+    <ClCompile Include="GuildTournamentMgr.cpp">
+      <Filter>Source Files\GameSystem\GuildTournamentMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="StatisticsManager.cpp">
+      <Filter>Source Files\GameSystem\Statistics</Filter>
+    </ClCompile>
+    <ClCompile Include="SiegeWarMgr.cpp">
+      <Filter>Source Files\GameSystem\SiegeWarMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="SiegeWarProfitMgr.cpp">
+      <Filter>Source Files\GameSystem\SiegeWarMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="cJackpotManager.cpp">
+      <Filter>Source Files\GameSystem\Jackpot</Filter>
+    </ClCompile>
+    <ClCompile Include="cMonsterSpeechManager.cpp">
+      <Filter>Source Files\GameSystem\MonSpeech</Filter>
+    </ClCompile>
+    <ClCompile Include="WeatherManager.cpp">
+      <Filter>Source Files\GameSystem\WeatherManager</Filter>
+    </ClCompile>
+    <ClCompile Include="SurvivalModeManager.cpp">
+      <Filter>Source Files\GameSystem\SurvivalMode</Filter>
+    </ClCompile>
+    <ClCompile Include="RarenessManager.cpp">
+      <Filter>Source Files\GameSystem\ItemRareness</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanItemManager.cpp">
+      <Filter>Source Files\GameSystem\Titan</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanManager.cpp">
+      <Filter>Source Files\GameSystem\Titan</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanShopItemSlot.cpp">
+      <Filter>Source Files\GameSystem\Titan</Filter>
+    </ClCompile>
+    <ClCompile Include="TitanWearSlot.cpp">
+      <Filter>Source Files\GameSystem\Titan</Filter>
+    </ClCompile>
+    <ClCompile Include="BobusangManager.cpp">
+      <Filter>Source Files\GameSystem\BobusangManager</Filter>
+    </ClCompile>
+    <ClCompile Include="GameEventManager.cpp">
+      <Filter>Source Files\GameSystem\ItemLimitManager</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemLimitManager.cpp">
+      <Filter>Source Files\GameSystem\ItemLimitManager</Filter>
+    </ClCompile>
+    <ClCompile Include="AutoNoteManager.cpp">
+      <Filter>Source Files\GameSystem\AutoNote</Filter>
+    </ClCompile>
+    <ClCompile Include="AutoNoteRoom.cpp">
+      <Filter>Source Files\GameSystem\AutoNote</Filter>
+    </ClCompile>
+    <ClCompile Include="FortWarManager.cpp">
+      <Filter>Source Files\GameSystem\FortWarManager</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]ServerModule\BootManager.cpp">
+      <Filter>Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]ServerModule\CommonDBMsgParser.cpp">
+      <Filter>Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]ServerModule\Console.cpp">
+      <Filter>Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]ServerModule\DataBase.cpp">
+      <Filter>Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]ServerModule\MiniDumper.cpp">
+      <Filter>Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]ServerModule\Network.cpp">
+      <Filter>Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]ServerModule\ServerListManager.cpp">
+      <Filter>Module</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Header\CommonCalcFunc.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Header\CommonGameFunc.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Header\GameResourceManager.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Header\vector.cpp">
+      <Filter>Common</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Header\TargetList\TargetData.cpp">
+      <Filter>Common\TargetList No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Header\TargetList\TargetList.cpp">
+      <Filter>Common\TargetList No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Header\TargetList\TargetListIterator.cpp">
+      <Filter>Common\TargetList No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\DelayGroup.cpp">
+      <Filter>Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\skillinfo.cpp">
+      <Filter>Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillManager_client.cpp">
+      <Filter>Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillManager_server.cpp">
+      <Filter>Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\ValueInSung.cpp">
+      <Filter>Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillArea.cpp">
+      <Filter>Skill\Area</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillAreaData.cpp">
+      <Filter>Skill\Area</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillAreaManager.cpp">
+      <Filter>Skill\Area</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObject_client.cpp">
+      <Filter>Skill\SkillObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObject_Mine.cpp">
+      <Filter>Skill\SkillObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\skillobject_server.cpp">
+      <Filter>Skill\SkillObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectFactory.cpp">
+      <Filter>Skill\SkillObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectTargetList.cpp">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectTargetList_Area.cpp">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectTargetList_Circle.cpp">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectTargetList_Fixed.cpp">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectTargetList_One.cpp">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectSingleUnit.cpp">
+      <Filter>Skill\SkillObject\SingleUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectSingleUnit_Attack.cpp">
+      <Filter>Skill\SkillObject\SingleUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectSingleUnit_Heal.cpp">
+      <Filter>Skill\SkillObject\SingleUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectSingleUnit_Recharge.cpp">
+      <Filter>Skill\SkillObject\SingleUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectTerminator.cpp">
+      <Filter>Skill\SkillObject\Terminator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectTerminator_Time.cpp">
+      <Filter>Skill\SkillObject\Terminator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectFirstUnit.cpp">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectFirstUnit_Attack.cpp">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectFirstUnit_Job.cpp">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectFirstUnit_Recover.cpp">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectFirstUnit_SingleSpecialState.cpp">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectStateUnit.cpp">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectStateUnit_AmplifiedPower.cpp">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectStateUnit_DummyState.cpp">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectStateUnit_StatusAttach.cpp">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectStateUnit_TieUp.cpp">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit_Attack.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit_CounterAttack.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit_Defence.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit_Dodge1.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit_Immune.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit_MaxLife.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit_MoveSpeed.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit_SkipEffect.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SkillObjectAttachUnit_Vampiric.cpp">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\Status.cpp">
+      <Filter>Skill\Status</Filter>
+    </ClCompile>
+    <ClCompile Include="AttackCalc.cpp">
+      <Filter>Skill\Attack</Filter>
+    </ClCompile>
+    <ClCompile Include="AttackManager.cpp">
+      <Filter>Skill\Attack</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\AmplifiedPower.cpp">
+      <Filter>Skill\SpecialState</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\DetectState.cpp">
+      <Filter>Skill\SpecialState</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\SpecialState.cpp">
+      <Filter>Skill\SpecialState</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Skill\StunState.cpp">
+      <Filter>Skill\SpecialState</Filter>
+    </ClCompile>
+    <ClCompile Include="Distributer.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="MapObject.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Monster.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Npc.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Object.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectEvent.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Pet.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="PetManager.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="PetSpeechManager.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Titan.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="BossMonster.cpp">
+      <Filter>Object\BossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="BossMonsterInfo.cpp">
+      <Filter>Object\BossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="BossMonsterManager.cpp">
+      <Filter>Object\BossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="BossRewardsManager.cpp">
+      <Filter>Object\BossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="BossState.cpp">
+      <Filter>Object\BossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="SummonGroup.cpp">
+      <Filter>Object\BossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="SummonInfo.cpp">
+      <Filter>Object\BossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="SummonMonster.cpp">
+      <Filter>Object\BossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="FieldBossMonster.cpp">
+      <Filter>Object\FieldBossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="FieldBossMonsterManager.cpp">
+      <Filter>Object\FieldBossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="FieldSubMonster.cpp">
+      <Filter>Object\FieldBossMonster</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\BattleSystem_Client.cpp">
+      <Filter>BattleSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\BattleSystem_Server.cpp">
+      <Filter>BattleSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\MunpaField\Battle_MunpaField.cpp">
+      <Filter>BattleSystem\MunpaField</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\MunpaField\BattleFactory_MunpaField.cpp">
+      <Filter>BattleSystem\MunpaField</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\MunpaField\BattleTeam_MunpaField.cpp">
+      <Filter>BattleSystem\MunpaField</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\Battle.cpp">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\BattleFactory.cpp">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\BattleObject.cpp">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\BattleRect.cpp">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\BattleTeam.cpp">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\VimuStreet\Battle_VimuStreet.cpp">
+      <Filter>BattleSystem\VimuStreet</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\VimuStreet\BattleFactory_VimuStreet.cpp">
+      <Filter>BattleSystem\VimuStreet</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\VimuStreet\BattleTeam_VimuStreet.cpp">
+      <Filter>BattleSystem\VimuStreet</Filter>
+    </ClCompile>
+    <ClCompile Include="VimuManager.cpp">
+      <Filter>BattleSystem\VimuStreet</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\MurimField\battle_murimfield.cpp">
+      <Filter>BattleSystem\MurimField</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\MurimField\battlefactory_murimfield.cpp">
+      <Filter>BattleSystem\MurimField</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\MurimField\battleteam_murimfield.cpp">
+      <Filter>BattleSystem\MurimField</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\GTournament\Battle_GTournament.cpp">
+      <Filter>BattleSystem\GTournament</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\GTournament\BattleFactory_GTournament.cpp">
+      <Filter>BattleSystem\GTournament</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\GTournament\BattleTeam_GTournament.cpp">
+      <Filter>BattleSystem\GTournament</Filter>
+    </ClCompile>
+    <ClCompile Include="BattleFactory_Default.cpp">
+      <Filter>BattleSystem\Default</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\SiegeWar\Battle_SiegeWar.cpp">
+      <Filter>BattleSystem\SiegeWar</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\SiegeWar\BattleFactory_SiegeWar.cpp">
+      <Filter>BattleSystem\SiegeWar</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\SiegeWar\BattleTeam_SiegeWar.cpp">
+      <Filter>BattleSystem\SiegeWar</Filter>
+    </ClCompile>
+    <ClCompile Include="AIManager.cpp">
+      <Filter>AI</Filter>
+    </ClCompile>
+    <ClCompile Include="AIParam.cpp">
+      <Filter>AI</Filter>
+    </ClCompile>
+    <ClCompile Include="HelpRequestManager.cpp">
+      <Filter>AI</Filter>
+    </ClCompile>
+    <ClCompile Include="MsgRouter.cpp">
+      <Filter>AI</Filter>
+    </ClCompile>
+    <ClCompile Include="PatternObject.cpp">
+      <Filter>AI</Filter>
+    </ClCompile>
+    <ClCompile Include="RecallManager.cpp">
+      <Filter>AI</Filter>
+    </ClCompile>
+    <ClCompile Include="StateMachinen.cpp">
+      <Filter>AI</Filter>
+    </ClCompile>
+    <ClCompile Include="StateParam.cpp">
+      <Filter>AI</Filter>
+    </ClCompile>
+    <ClCompile Include="AIGroupManager.cpp">
+      <Filter>AI\New No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="AIGroupPrototype.cpp">
+      <Filter>AI\New No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="AISystem.cpp">
+      <Filter>AI\New No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="AIUniqueGroup.cpp">
+      <Filter>AI\New No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="GroupRegenInfo.cpp">
+      <Filter>AI\New No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="RegenConditionInfo.cpp">
+      <Filter>AI\New No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="RegenManager.cpp">
+      <Filter>AI\New No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="RegenPrototype.cpp">
+      <Filter>AI\New No. 1</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\ACTION.cpp">
+      <Filter>Condition</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\ACTION_exe.cpp">
+      <Filter>Condition</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\ActionManager.cpp">
+      <Filter>Condition</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\ConditionFactory.cpp">
+      <Filter>Condition</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\ConditionManager.cpp">
+      <Filter>Condition</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\ConditionNode.cpp">
+      <Filter>Condition</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\ConditionObject.cpp">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\ConditionObjectManager.cpp">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\DATA.cpp">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\OPDATA.cpp">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\RESOURCE.cpp">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\SITUATION.cpp">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Condition\SITUATION_exe.cpp">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClCompile>
+    <ClCompile Include="PathManager.cpp">
+      <Filter>Path</Filter>
+    </ClCompile>
+    <ClCompile Include="STRPath.cpp">
+      <Filter>Path</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\Ability.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityCommonHeader.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityGroup.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityInfo.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityManager.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityUpdater.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityUpdater_ApplyData.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityUpdater_CheckLevelUp.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityUpdater_Database.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityUse.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityUse_Job.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityUse_KyungGong.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityUse_Pet.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Ability\AbilityUse_Society.cpp">
+      <Filter>Ability</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Suryun\SuryunDefine.cpp">
+      <Filter>Suryun</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Suryun\SuryunManager_client.cpp">
+      <Filter>Suryun</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]Suryun\SuryunManager_server.cpp">
+      <Filter>Suryun</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\Suryun\Battle_Suryun.cpp">
+      <Filter>Suryun\Battle Suryun</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\Suryun\BattleFactory_Suryun.cpp">
+      <Filter>Suryun\Battle Suryun</Filter>
+    </ClCompile>
+    <ClCompile Include="..\[CC]BattleSystem\Suryun\BattleTeam_Suryun.cpp">
+      <Filter>Suryun\Battle Suryun</Filter>
+    </ClCompile>
+    <ClCompile Include="SuryunRegen.cpp">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClCompile>
+    <ClCompile Include="SuryunRegenGroup.cpp">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClCompile>
+    <ClCompile Include="SuryunRegenGroupInfo.cpp">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClCompile>
+    <ClCompile Include="SuryunRegenInfo.cpp">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClCompile>
+    <ClCompile Include="SuryunRegenManager.cpp">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CommonNetworkMsgParser.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapChange.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapDBMsgParser.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MapNetworkMsgParser.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryChecker.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MHError.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MHFile.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OptionManager.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ServerSystem.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ServerTable.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UserTable.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectFactory.h">
+      <Filter>Source Files\ObjectFactory</Filter>
+    </ClInclude>
+    <ClInclude Include="DataBlock.h">
+      <Filter>Source Files\PackedData</Filter>
+    </ClInclude>
+    <ClInclude Include="DataBlockManager.h">
+      <Filter>Source Files\PackedData</Filter>
+    </ClInclude>
+    <ClInclude Include="PackedData.h">
+      <Filter>Source Files\PackedData</Filter>
+    </ClInclude>
+    <ClInclude Include="FixedTile.h">
+      <Filter>Source Files\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="FixedTileInfo.h">
+      <Filter>Source Files\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="MHMap.h">
+      <Filter>Source Files\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="Tile.h">
+      <Filter>Source Files\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="TileGroup.h">
+      <Filter>Source Files\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="TileManager.h">
+      <Filter>Source Files\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="PatternNPC.h">
+      <Filter>Source Files\GameSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="RegenNPC.h">
+      <Filter>Source Files\GameSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="StateNPC.h">
+      <Filter>Source Files\GameSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="CharMove.h">
+      <Filter>Source Files\GameSystem\Move</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemDrop.h">
+      <Filter>Source Files\GameSystem\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="MapItemDrop.h">
+      <Filter>Source Files\GameSystem\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="FortWarWareSlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="InventorySlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemContainer.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemManager.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemSlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="MunpaWareSlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="PetInvenSlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="PetWearSlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="PyogukSlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="ShopInvenSlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="ShopItemManager.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="ShopItemSlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="WearSlot.h">
+      <Filter>Source Files\GameSystem\Item\New</Filter>
+    </ClInclude>
+    <ClInclude Include="Purse.h">
+      <Filter>Source Files\GameSystem\Item\Money</Filter>
+    </ClInclude>
+    <ClInclude Include="Quest.h">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="QuestGroup.h">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="QuestManager.h">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="QuestMapMgr.h">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="QuestRegenMgr.h">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="QuestUpdater.h">
+      <Filter>Source Files\GameSystem\Quest</Filter>
+    </ClInclude>
+    <ClInclude Include="CQuestBase.h">
+      <Filter>Source Files\GameSystem\Quest\NewbieGuide</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestDefines.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestEvent.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestLimit.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestLimit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestLimitKind.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestLimit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestLimitKind_Level.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestLimit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestLimitKind_Quest.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestLimit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestScriptLoader.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestScript</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestString.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestScript</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestInfo.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestInfo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\SubQuestInfo.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestInfo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestCondition.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestExecute.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestExecute_Count.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestExecute_Item.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestExecute_Quest.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestExecute_RandomItem.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestExecute_Time.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestTrigger.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestTrigger</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestNpc.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestNpcScript</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestNpcData.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestNpcScript</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestNpcScript.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestNpcScript</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Quest\QuestNpcScriptData.h">
+      <Filter>Source Files\GameSystem\Quest\QuestCommon\QuestNpcScript</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneralGridTable.h">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="Grid.h">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="GridSystem.h">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="GridTable.h">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="GridUnit.h">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="MurimGridTable.h">
+      <Filter>Source Files\GameSystem\GridSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="MugongManager.h">
+      <Filter>Source Files\GameSystem\Mugong</Filter>
+    </ClInclude>
+    <ClInclude Include="Economy.h">
+      <Filter>Source Files\GameSystem\Economy</Filter>
+    </ClInclude>
+    <ClInclude Include="MHTimeManager.h">
+      <Filter>Source Files\GameSystem\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="AuctionContents.h">
+      <Filter>Source Files\GameSystem\Auction</Filter>
+    </ClInclude>
+    <ClInclude Include="StatsCalcManager.h">
+      <Filter>Source Files\GameSystem\Stats</Filter>
+    </ClInclude>
+    <ClInclude Include="CharacterCalcManager.h">
+      <Filter>Source Files\GameSystem\Char</Filter>
+    </ClInclude>
+    <ClInclude Include="CharacterManager.h">
+      <Filter>Source Files\GameSystem\Char</Filter>
+    </ClInclude>
+    <ClInclude Include="Party.h">
+      <Filter>Source Files\GameSystem\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="PartyManager.h">
+      <Filter>Source Files\GameSystem\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="Distribute_Damage.h">
+      <Filter>Source Files\GameSystem\Party\DistributeWay</Filter>
+    </ClInclude>
+    <ClInclude Include="Distribute_Random.h">
+      <Filter>Source Files\GameSystem\Party\DistributeWay</Filter>
+    </ClInclude>
+    <ClInclude Include="DistributeWay.h">
+      <Filter>Source Files\GameSystem\Party\DistributeWay</Filter>
+    </ClInclude>
+    <ClInclude Include="UngijosikManager.h">
+      <Filter>Source Files\GameSystem\Ungijosik</Filter>
+    </ClInclude>
+    <ClInclude Include="TacticManager.h">
+      <Filter>Source Files\GameSystem\Tactic</Filter>
+    </ClInclude>
+    <ClInclude Include="TacticObject.h">
+      <Filter>Source Files\GameSystem\Tactic</Filter>
+    </ClInclude>
+    <ClInclude Include="TacticStartInfo.h">
+      <Filter>Source Files\GameSystem\Tactic</Filter>
+    </ClInclude>
+    <ClInclude Include="TaticAbilityInfo.h">
+      <Filter>Source Files\GameSystem\Tactic</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectStateManager.h">
+      <Filter>Source Files\GameSystem\State</Filter>
+    </ClInclude>
+    <ClInclude Include="ExchangeManager.h">
+      <Filter>Source Files\GameSystem\Exchange</Filter>
+    </ClInclude>
+    <ClInclude Include="ExchangeRoom.h">
+      <Filter>Source Files\GameSystem\Exchange</Filter>
+    </ClInclude>
+    <ClInclude Include="StreetStall.h">
+      <Filter>Source Files\GameSystem\StreeStall</Filter>
+    </ClInclude>
+    <ClInclude Include="StreetStallManager.h">
+      <Filter>Source Files\GameSystem\StreeStall</Filter>
+    </ClInclude>
+    <ClInclude Include="PyoGukManager.h">
+      <Filter>Source Files\GameSystem\PyoGuk</Filter>
+    </ClInclude>
+    <ClInclude Include="KyungGongInfo.h">
+      <Filter>Source Files\GameSystem\KyungGong</Filter>
+    </ClInclude>
+    <ClInclude Include="KyungGongManager.h">
+      <Filter>Source Files\GameSystem\KyungGong</Filter>
+    </ClInclude>
+    <ClInclude Include="FriendManager.h">
+      <Filter>Source Files\GameSystem\Friend</Filter>
+    </ClInclude>
+    <ClInclude Include="FameManager.h">
+      <Filter>Source Files\GameSystem\Fame</Filter>
+    </ClInclude>
+    <ClInclude Include="QuickManager.h">
+      <Filter>Source Files\GameSystem\Quick</Filter>
+    </ClInclude>
+    <ClInclude Include="LootingManager.h">
+      <Filter>Source Files\GameSystem\PKManager</Filter>
+    </ClInclude>
+    <ClInclude Include="LootingRoom.h">
+      <Filter>Source Files\GameSystem\PKManager</Filter>
+    </ClInclude>
+    <ClInclude Include="PKManager.h">
+      <Filter>Source Files\GameSystem\PKManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Channel.h">
+      <Filter>Source Files\GameSystem\Channel</Filter>
+    </ClInclude>
+    <ClInclude Include="ChannelSystem.h">
+      <Filter>Source Files\GameSystem\Channel</Filter>
+    </ClInclude>
+    <ClInclude Include="CheckRoutine.h">
+      <Filter>Source Files\GameSystem\check</Filter>
+    </ClInclude>
+    <ClInclude Include="PeaceWarModManager.h">
+      <Filter>Source Files\GameSystem\PeaceWarMode</Filter>
+    </ClInclude>
+    <ClInclude Include="WantedInfo.h">
+      <Filter>Source Files\GameSystem\Wanted</Filter>
+    </ClInclude>
+    <ClInclude Include="WantedManager.h">
+      <Filter>Source Files\GameSystem\Wanted</Filter>
+    </ClInclude>
+    <ClInclude Include="JournalManager.h">
+      <Filter>Source Files\GameSystem\Journal</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinforceManager.h">
+      <Filter>Source Files\GameSystem\ItemReinforce</Filter>
+    </ClInclude>
+    <ClInclude Include="DissolutionManager.h">
+      <Filter>Source Files\GameSystem\ItemDissolution</Filter>
+    </ClInclude>
+    <ClInclude Include="SocietyActManager.h">
+      <Filter>Source Files\GameSystem\SocietyActManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Guild.h">
+      <Filter>Source Files\GameSystem\Guild</Filter>
+    </ClInclude>
+    <ClInclude Include="GuildManager.h">
+      <Filter>Source Files\GameSystem\Guild</Filter>
+    </ClInclude>
+    <ClInclude Include="GuildMark.h">
+      <Filter>Source Files\GameSystem\Guild</Filter>
+    </ClInclude>
+    <ClInclude Include="GuildUnion.h">
+      <Filter>Source Files\GameSystem\Guild\GuildUnion</Filter>
+    </ClInclude>
+    <ClInclude Include="GuildUnionManager.h">
+      <Filter>Source Files\GameSystem\Guild\GuildUnion</Filter>
+    </ClInclude>
+    <ClInclude Include="GuildWarehouse.h">
+      <Filter>Source Files\GameSystem\Guild\GuildWarehouse</Filter>
+    </ClInclude>
+    <ClInclude Include="ChangeItemMgr.h">
+      <Filter>Source Files\GameSystem\ChangeItem</Filter>
+    </ClInclude>
+    <ClInclude Include="EventMapMgr.h">
+      <Filter>Source Files\GameSystem\EventMap</Filter>
+    </ClInclude>
+    <ClInclude Include="GuildFieldWarMgr.h">
+      <Filter>Source Files\GameSystem\GuildFieldWar</Filter>
+    </ClInclude>
+    <ClInclude Include="PartyWarMgr.h">
+      <Filter>Source Files\GameSystem\PartyWar</Filter>
+    </ClInclude>
+    <ClInclude Include="GuildTournamentMgr.h">
+      <Filter>Source Files\GameSystem\GuildTournamentMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="StatisticsManager.h">
+      <Filter>Source Files\GameSystem\Statistics</Filter>
+    </ClInclude>
+    <ClInclude Include="SiegeWarMgr.h">
+      <Filter>Source Files\GameSystem\SiegeWarMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="SiegeWarProfitMgr.h">
+      <Filter>Source Files\GameSystem\SiegeWarMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="cJackpotManager.h">
+      <Filter>Source Files\GameSystem\Jackpot</Filter>
+    </ClInclude>
+    <ClInclude Include="cMonsterSpeechManager.h">
+      <Filter>Source Files\GameSystem\MonSpeech</Filter>
+    </ClInclude>
+    <ClInclude Include="WeatherManager.h">
+      <Filter>Source Files\GameSystem\WeatherManager</Filter>
+    </ClInclude>
+    <ClInclude Include="SurvivalModeManager.h">
+      <Filter>Source Files\GameSystem\SurvivalMode</Filter>
+    </ClInclude>
+    <ClInclude Include="RarenessManager.h">
+      <Filter>Source Files\GameSystem\ItemRareness</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanItemManager.h">
+      <Filter>Source Files\GameSystem\Titan</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanManager.h">
+      <Filter>Source Files\GameSystem\Titan</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanShopItemSlot.h">
+      <Filter>Source Files\GameSystem\Titan</Filter>
+    </ClInclude>
+    <ClInclude Include="TitanWearSlot.h">
+      <Filter>Source Files\GameSystem\Titan</Filter>
+    </ClInclude>
+    <ClInclude Include="BobusangManager.h">
+      <Filter>Source Files\GameSystem\BobusangManager</Filter>
+    </ClInclude>
+    <ClInclude Include="GameEventManager.h">
+      <Filter>Source Files\GameSystem\ItemLimitManager</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemLimitManager.h">
+      <Filter>Source Files\GameSystem\ItemLimitManager</Filter>
+    </ClInclude>
+    <ClInclude Include="AutoNoteManager.h">
+      <Filter>Source Files\GameSystem\AutoNote</Filter>
+    </ClInclude>
+    <ClInclude Include="AutoNoteRoom.h">
+      <Filter>Source Files\GameSystem\AutoNote</Filter>
+    </ClInclude>
+    <ClInclude Include="FortWarManager.h">
+      <Filter>Source Files\GameSystem\FortWarManager</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\BootManager.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\CommonDBMsgParser.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\Console.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\console_type.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\DataBase.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\DB.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\DBThreadInterface.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\define.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\iconsole.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\iconsole_guid.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\inetwork.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\MiniDumper.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\net_define.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\Network.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\network_guid.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\Noncopyable.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\ServerListManager.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\TConsole_Def.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\TConsole_Guids.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\TConsole_Interface.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]ServerModule\typedef.h">
+      <Filter>Module</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\AddableInfo.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\ClientGameDefine.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\ClientGameStruct.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\CommonCalcFunc.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\CommonDefine.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\CommonGameDefine.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\CommonGameFunc.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\CommonGameStruct.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\CommonStruct.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\CommonStructMS.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\GameResourceManager.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\GameResourceStruct.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\Protocol.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\ServerGameDefine.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\ServerGameStruct.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\vector.h">
+      <Filter>Common</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\TargetList\TargetData.h">
+      <Filter>Common\TargetList No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\TargetList\TargetList.h">
+      <Filter>Common\TargetList No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Header\TargetList\TargetListIterator.h">
+      <Filter>Common\TargetList No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\DelayGroup.h">
+      <Filter>Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\skillinfo.h">
+      <Filter>Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillManager_client.h">
+      <Filter>Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\skillmanager_server.h">
+      <Filter>Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\ValueInSung.h">
+      <Filter>Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillArea.h">
+      <Filter>Skill\Area</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillAreaData.h">
+      <Filter>Skill\Area</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillAreaManager.h">
+      <Filter>Skill\Area</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObject_client.h">
+      <Filter>Skill\SkillObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObject_Mine.h">
+      <Filter>Skill\SkillObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\skillobject_server.h">
+      <Filter>Skill\SkillObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectFactory.h">
+      <Filter>Skill\SkillObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectTargetList.h">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectTargetList_Area.h">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectTargetList_Circle.h">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectTargetList_Fixed.h">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectTargetList_One.h">
+      <Filter>Skill\SkillObject\TargetList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectSingleUnit.h">
+      <Filter>Skill\SkillObject\SingleUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectSingleUnit_Attack.h">
+      <Filter>Skill\SkillObject\SingleUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectSingleUnit_Heal.h">
+      <Filter>Skill\SkillObject\SingleUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectSingleUnit_Recharge.h">
+      <Filter>Skill\SkillObject\SingleUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectTerminator.h">
+      <Filter>Skill\SkillObject\Terminator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectTerminator_Time.h">
+      <Filter>Skill\SkillObject\Terminator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectFirstUnit.h">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectFirstUnit_Attack.h">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectFirstUnit_Job.h">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectFirstUnit_Recover.h">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectFirstUnit_SingleSpecialState.h">
+      <Filter>Skill\SkillObject\FirstUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectStateUnit.h">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectStateUnit_AmplifiedPower.h">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectStateUnit_DummyState.h">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectStateUnit_StatusAttach.h">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectStateUnit_TieUp.h">
+      <Filter>Skill\SkillObject\StateUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit_Attack.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit_CounterAttack.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit_Defence.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit_Dodge1.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit_Immune.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit_MaxLife.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit_MoveSpeed.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit_SkipEffect.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SkillObjectAttachUnit_Vampiric.h">
+      <Filter>Skill\SkillObject\AttachUnit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\Status.h">
+      <Filter>Skill\Status</Filter>
+    </ClInclude>
+    <ClInclude Include="AttackCalc.h">
+      <Filter>Skill\Attack</Filter>
+    </ClInclude>
+    <ClInclude Include="AttackManager.h">
+      <Filter>Skill\Attack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\AmplifiedPower.h">
+      <Filter>Skill\SpecialState</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\DetectState.h">
+      <Filter>Skill\SpecialState</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\SpecialState.h">
+      <Filter>Skill\SpecialState</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Skill\StunState.h">
+      <Filter>Skill\SpecialState</Filter>
+    </ClInclude>
+    <ClInclude Include="Distributer.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="MapObject.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Monster.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Npc.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Object.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectEvent.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Pet.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="PetManager.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="PetSpeechManager.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Titan.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="BossMonster.h">
+      <Filter>Object\BossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="BossMonsterInfo.h">
+      <Filter>Object\BossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="BossMonsterManager.h">
+      <Filter>Object\BossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="BossRewardsManager.h">
+      <Filter>Object\BossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="BossState.h">
+      <Filter>Object\BossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="SummonGroup.h">
+      <Filter>Object\BossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="SummonInfo.h">
+      <Filter>Object\BossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="SummonMonster.h">
+      <Filter>Object\BossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="FieldBossMonster.h">
+      <Filter>Object\FieldBossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="FieldBossMonsterManager.h">
+      <Filter>Object\FieldBossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="FieldSubMonster.h">
+      <Filter>Object\FieldBossMonster</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\BattleSystem_Client.h">
+      <Filter>BattleSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\BattleSystem_Server.h">
+      <Filter>BattleSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\MunpaField\Battle_MunpaField.h">
+      <Filter>BattleSystem\MunpaField</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\MunpaField\BattleFactory_MunpaField.h">
+      <Filter>BattleSystem\MunpaField</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\MunpaField\BattleTeam_MunpaField.h">
+      <Filter>BattleSystem\MunpaField</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\Battle.h">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\BattleFactory.h">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\BattleObject.h">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\BattleRect.h">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\BattleTeam.h">
+      <Filter>BattleSystem\BaseBattle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\VimuStreet\Battle_VimuStreet.h">
+      <Filter>BattleSystem\VimuStreet</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\VimuStreet\BattleFactory_VimuStreet.h">
+      <Filter>BattleSystem\VimuStreet</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\VimuStreet\BattleTeam_VimuStreet.h">
+      <Filter>BattleSystem\VimuStreet</Filter>
+    </ClInclude>
+    <ClInclude Include="VimuManager.h">
+      <Filter>BattleSystem\VimuStreet</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\MurimField\battle_murimfield.h">
+      <Filter>BattleSystem\MurimField</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\MurimField\battlefactory_murimfield.h">
+      <Filter>BattleSystem\MurimField</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\MurimField\battleteam_murimfield.h">
+      <Filter>BattleSystem\MurimField</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\GTournament\Battle_GTournament.h">
+      <Filter>BattleSystem\GTournament</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\GTournament\BattleFactory_GTournament.h">
+      <Filter>BattleSystem\GTournament</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\GTournament\BattleTeam_GTournament.h">
+      <Filter>BattleSystem\GTournament</Filter>
+    </ClInclude>
+    <ClInclude Include="BattleFactory_Default.h">
+      <Filter>BattleSystem\Default</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\SiegeWar\Battle_SiegeWar.h">
+      <Filter>BattleSystem\SiegeWar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\SiegeWar\BattleFactory_SiegeWar.h">
+      <Filter>BattleSystem\SiegeWar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\SiegeWar\BattleTeam_SiegeWar.h">
+      <Filter>BattleSystem\SiegeWar</Filter>
+    </ClInclude>
+    <ClInclude Include="AIDefine.h">
+      <Filter>AI</Filter>
+    </ClInclude>
+    <ClInclude Include="AIManager.h">
+      <Filter>AI</Filter>
+    </ClInclude>
+    <ClInclude Include="AIParam.h">
+      <Filter>AI</Filter>
+    </ClInclude>
+    <ClInclude Include="HelpRequestManager.h">
+      <Filter>AI</Filter>
+    </ClInclude>
+    <ClInclude Include="MsgRouter.h">
+      <Filter>AI</Filter>
+    </ClInclude>
+    <ClInclude Include="PatternObject.h">
+      <Filter>AI</Filter>
+    </ClInclude>
+    <ClInclude Include="RecallManager.h">
+      <Filter>AI</Filter>
+    </ClInclude>
+    <ClInclude Include="StateMachinen.h">
+      <Filter>AI</Filter>
+    </ClInclude>
+    <ClInclude Include="StateParam.h">
+      <Filter>AI</Filter>
+    </ClInclude>
+    <ClInclude Include="AIGroupManager.h">
+      <Filter>AI\New No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="AIGroupPrototype.h">
+      <Filter>AI\New No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="AISystem.h">
+      <Filter>AI\New No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="AIUniqueGroup.h">
+      <Filter>AI\New No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="GroupRegenInfo.h">
+      <Filter>AI\New No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="RegenConditionInfo.h">
+      <Filter>AI\New No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="RegenManager.h">
+      <Filter>AI\New No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="RegenPrototype.h">
+      <Filter>AI\New No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\ACTION.h">
+      <Filter>Condition</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\ACTION_exe.h">
+      <Filter>Condition</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\ACTION_incl.h">
+      <Filter>Condition</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\ActionManager.h">
+      <Filter>Condition</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\ConditionFactory.h">
+      <Filter>Condition</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\ConditionManager.h">
+      <Filter>Condition</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\ConditionNode.h">
+      <Filter>Condition</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\ConditionObject.h">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\ConditionObjectManager.h">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\DATA.h">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\OPDATA.h">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\RESOURCE.h">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\SITUATION.h">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\SITUATION_exe.h">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Condition\SITUATION_incl.h">
+      <Filter>Condition\ConditionObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\FileStorage_typedef.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\GXSCHEDULE_PROC_MSG.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IAudio.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IAudio_GUID.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IExecutive.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IExecutive_GUID.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IFileStorage.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IFileStorage_GUID.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IGeometry.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IGeometry_GUID.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IRenderer.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IRenderer_GUID.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\mesh_flag.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\motion_flag.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\StdAfx.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\typedef.h">
+      <Filter>EngineLib\common No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGXGFunc\global.h">
+      <Filter>EngineLib\func</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGXGFunc\type.h">
+      <Filter>EngineLib\func</Filter>
+    </ClInclude>
+    <ClInclude Include="PathManager.h">
+      <Filter>Path</Filter>
+    </ClInclude>
+    <ClInclude Include="STRPath.h">
+      <Filter>Path</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\Ability.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityCommonHeader.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityGroup.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityInfo.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityManager.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityUpdater.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityUpdater_ApplyData.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityUpdater_CheckLevelUp.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityUpdater_Database.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityUse.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityUse_Job.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityUse_KyungGong.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityUse_Pet.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Ability\AbilityUse_Society.h">
+      <Filter>Ability</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Suryun\SuryunDefine.h">
+      <Filter>Suryun</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Suryun\SuryunManager_client.h">
+      <Filter>Suryun</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]Suryun\SuryunManager_server.h">
+      <Filter>Suryun</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\Suryun\Battle_Suryun.h">
+      <Filter>Suryun\Battle Suryun</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\Suryun\BattleFactory_Suryun.h">
+      <Filter>Suryun\Battle Suryun</Filter>
+    </ClInclude>
+    <ClInclude Include="..\[CC]BattleSystem\Suryun\BattleTeam_Suryun.h">
+      <Filter>Suryun\Battle Suryun</Filter>
+    </ClInclude>
+    <ClInclude Include="SuryunRegen.h">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClInclude>
+    <ClInclude Include="SuryunRegenGroup.h">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClInclude>
+    <ClInclude Include="SuryunRegenGroupInfo.h">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClInclude>
+    <ClInclude Include="SuryunRegenInfo.h">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClInclude>
+    <ClInclude Include="SuryunRegenManager.h">
+      <Filter>Suryun\SuryunRegen</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\4DyuchiGRX_common\math.inl">
+      <Filter>EngineLib\common No. 1</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="..\4DyuchiGXGFunc\SS3DGFunc.lib">
+      <Filter>EngineLib\func</Filter>
+    </Library>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{6dfb74d4-745b-4a12-a68d-553f57652bb7}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{d172c55c-c2ea-4aa8-a415-9d5ca2ecaa17}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="map">
+      <UniqueIdentifier>{451c9ae9-7761-44da-9b8d-ec8460d334d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="map\myself97">
+      <UniqueIdentifier>{bafacfe3-274f-4d8f-9023-f437e994971b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="map\myself97\충돌처리">
+      <UniqueIdentifier>{01579beb-65bf-4eb0-95bf-2cbe813e3f75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="map\myself97\StaticTree">
+      <UniqueIdentifier>{ef516ced-f654-4c6c-8b2e-0004e76946cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="executive">
+      <UniqueIdentifier>{d1638040-7978-40ab-8fd9-b2a1d2f219f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="misc">
+      <UniqueIdentifier>{fd9060b7-eeb7-42db-90d2-070512aef195}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="COM Interface">
+      <UniqueIdentifier>{b0cd09a2-4616-4b5b-a694-218c7710a936}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object">
+      <UniqueIdentifier>{4cf2604f-0c92-4b41-ac13-88b0a82112e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ShadeManager">
+      <UniqueIdentifier>{731dd42a-0386-4d47-9621-ce2df93fe800}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{dd4cc14d-8afe-4ac8-857d-5e02ec937bb1}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+    <Filter Include="导出到文件">
+      <UniqueIdentifier>{9b4e87d1-aeb1-4d30-aa7f-9acc71916e52}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="4DyuchiGXEXECUTIVE.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\4DyuchiGRX_common\math.inl">
+      <Filter>misc</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="factory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GXDefault.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="map.cpp">
+      <Filter>map</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DyuchiGRX_myself97\CheckClock.cpp">
+      <Filter>map\myself97</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DyuchiGRX_myself97\Logger.cpp">
+      <Filter>map\myself97</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DyuchiGRX_myself97\MClipper.cpp">
+      <Filter>map\myself97</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DyuchiGRX_myself97\Myself97Common.cpp">
+      <Filter>map\myself97</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DyuchiGRX_myself97\TriangleLib.cpp">
+      <Filter>map\myself97</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DYUCHIGRX_MYSELF97\CollisionTest\AAEllipsoidCollisionTest.cpp">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DYUCHIGRX_MYSELF97\CollisionTest\CollisionTestMovingEllipsoidMeetTriangle.cpp">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DYUCHIGRX_MYSELF97\CollisionTest\CollisionTestMovingSphereMeetTriangle.cpp">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DyuchiGRX_myself97\CollisionTest\DummyCollisionTest.cpp">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DyuchiGRX_myself97\CollisionTest\SphereCollisionTest.cpp">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClCompile>
+    <ClCompile Include="..\4DyuchiGRX_myself97\MStaticObjectTree.cpp">
+      <Filter>map\myself97\StaticTree</Filter>
+    </ClCompile>
+    <ClCompile Include="executive.cpp">
+      <Filter>executive</Filter>
+    </ClCompile>
+    <ClCompile Include="GXDecal.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="GXEventTriggerObject.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="GXHFieldMapObject.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="GXLight.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="GXMapObject.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="GXObject.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="GXStaticMapObject.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="ShadeManager.cpp">
+      <Filter>ShadeManager</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Script1.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="factory.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\FileStorage_typedef.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="global_variable.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GXDefault.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="map.h">
+      <Filter>map</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_myself97\CheckClock.h">
+      <Filter>map\myself97</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_myself97\logger.h">
+      <Filter>map\myself97</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_myself97\MClipper.h">
+      <Filter>map\myself97</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_myself97\Myself97Common.h">
+      <Filter>map\myself97</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_myself97\TriangleLib.h">
+      <Filter>map\myself97</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DYUCHIGRX_MYSELF97\CollisionTest\AAEllipsoidCollisionTest.h">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DYUCHIGRX_MYSELF97\CollisionTest\CollisionTestMovingEllipsoidMeetTriangle.h">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DYUCHIGRX_MYSELF97\CollisionTest\CollisionTestMovingSphereMeetTriangle.h">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_myself97\CollisionTest\DummyCollisionTest.h">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_myself97\CollisionTest\SphereCollisionTest.h">
+      <Filter>map\myself97\충돌처리</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_myself97\MStaticObjectTree.h">
+      <Filter>map\myself97\StaticTree</Filter>
+    </ClInclude>
+    <ClInclude Include="executive.h">
+      <Filter>executive</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGXGFunc\global.h">
+      <Filter>misc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DYUCHIGRX_COMMON\GXSCHEDULE_PROC_MSG.h">
+      <Filter>misc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\mesh_flag.h">
+      <Filter>misc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\typedef.h">
+      <Filter>misc</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IExecutive.h">
+      <Filter>COM Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IExecutive_GUID.h">
+      <Filter>COM Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IFileStorage.h">
+      <Filter>COM Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IGeometry.h">
+      <Filter>COM Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IGeometry_GUID.h">
+      <Filter>COM Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IRenderer.h">
+      <Filter>COM Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiGRX_common\IRenderer_GUID.h">
+      <Filter>COM Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="GXDecal.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="GXEventTriggerObject.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="GXHFieldMapObject.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="GXLight.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="GXMapObject.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="GXObject.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="GXStaticMapObject.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="ShadeManager.h">
+      <Filter>ShadeManager</Filter>
+    </ClInclude>
+    <ClInclude Include="printtofile.h">
+      <Filter>导出到文件</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

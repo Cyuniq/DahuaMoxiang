@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{063298EC-0544-4DA3-904E-90E172DDC9F7}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>4DyuchiGXExecutive</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(ProjectDir)..\\..\\Output\\Bin\Client\4DyuchiGXExecutive\\</OutDir>
+    <IntDir>$(ProjectDir)build\$(Configuration)\</IntDir>
+    <TargetName>SS3DExecutiveForMuk</TargetName>
+    <TargetExt>.dll</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)..\4DyuchiGRX_common;$(ProjectDir)..\4DyuchiGXGFunc;$(ProjectDir)..\4DyuchiGRX_myself97;$(ProjectDir)..\4DyuchiGRX_myself97\CollisionTest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;MY4DYUCHIGXEXECUTIVE_EXPORTS;_MBCS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(ProjectDir)..\4DyuchiGXGFunc;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <ProgramDatabaseFile>$(OutDir)$(TargetName).pdb</ProgramDatabaseFile>
+      <ModuleDefinitionFile>$(ProjectDir)4DyuchiGXEXECUTIVE.def</ModuleDefinitionFile>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0412</Culture>
+    </ResourceCompile>
+    <PostBuildEvent>
+      <Command>xcopy /Y /I "$(TargetPath)" "$(ProjectDir)..\..\Mx_Client\\"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="factory.cpp" />
+    <ClCompile Include="GXDefault.cpp" />
+    <ClCompile Include="map.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\CheckClock.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\Logger.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\MClipper.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\Myself97Common.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\TriangleLib.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\CollisionTest\AAEllipsoidCollisionTest.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\CollisionTest\CollisionTestMovingEllipsoidMeetTriangle.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\CollisionTest\CollisionTestMovingSphereMeetTriangle.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\CollisionTest\DummyCollisionTest.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\CollisionTest\SphereCollisionTest.cpp" />
+    <ClCompile Include="..\4DyuchiGRX_myself97\MStaticObjectTree.cpp" />
+    <ClCompile Include="executive.cpp" />
+    <ClCompile Include="GXDecal.cpp" />
+    <ClCompile Include="GXEventTriggerObject.cpp" />
+    <ClCompile Include="GXHFieldMapObject.cpp" />
+    <ClCompile Include="GXLight.cpp" />
+    <ClCompile Include="GXMapObject.cpp" />
+    <ClCompile Include="GXObject.cpp" />
+    <ClCompile Include="GXStaticMapObject.cpp" />
+    <ClCompile Include="ShadeManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Script1.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

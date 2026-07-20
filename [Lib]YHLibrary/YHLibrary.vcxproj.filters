@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Network">
+      <UniqueIdentifier>{38832597-8830-47a3-863b-1751d69ce3b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MemoryPool">
+      <UniqueIdentifier>{d9becf49-24b3-4b91-8e01-19bf29b68490}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Etc">
+      <UniqueIdentifier>{7624d558-64fa-4381-ba00-907187419a4a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FileIO">
+      <UniqueIdentifier>{aa4ba4ee-a742-4ae2-a562-ec9b8f0f1efd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Encryption">
+      <UniqueIdentifier>{77b2eee6-8611-4766-b376-b91f7140c270}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STL">
+      <UniqueIdentifier>{4084f8e7-ae6d-4efd-885f-554f41e6e2b3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BaseNetworkInterface.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="connection.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="DEFINE.H">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="DESC_BASENETWORK.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="hashtable.h">
+      <Filter>Network</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryPool.h">
+      <Filter>MemoryPool</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryPoolTempl.h">
+      <Filter>MemoryPool</Filter>
+    </ClInclude>
+    <ClInclude Include="HSEL.h">
+      <Filter>Etc</Filter>
+    </ClInclude>
+    <ClInclude Include="IndexGenerator.h">
+      <Filter>Etc</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticString.h">
+      <Filter>Etc</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Etc</Filter>
+    </ClInclude>
+    <ClInclude Include="Strclass.h">
+      <Filter>Etc</Filter>
+    </ClInclude>
+    <ClInclude Include="StrTokenizer.h">
+      <Filter>Etc</Filter>
+    </ClInclude>
+    <ClInclude Include="Fileio.h">
+      <Filter>FileIO</Filter>
+    </ClInclude>
+    <ClInclude Include="Encryptor.h">
+      <Filter>Encryption</Filter>
+    </ClInclude>
+    <ClInclude Include="cConstLinkedList.h">
+      <Filter>STL</Filter>
+    </ClInclude>
+    <ClInclude Include="cLinkedList.h">
+      <Filter>STL</Filter>
+    </ClInclude>
+    <ClInclude Include="cLooseLinkedList.h">
+      <Filter>STL</Filter>
+    </ClInclude>
+    <ClInclude Include="PtrList.h">
+      <Filter>STL</Filter>
+    </ClInclude>
+    <ClInclude Include="Array.h" />
+    <ClInclude Include="YHLibrary.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="connection.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="hashtable.cpp">
+      <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="MemoryPool.cpp">
+      <Filter>MemoryPool</Filter>
+    </ClCompile>
+    <ClCompile Include="MemoryPoolTempl.cpp">
+      <Filter>MemoryPool</Filter>
+    </ClCompile>
+    <ClCompile Include="HSEL.cpp">
+      <Filter>Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="Strclass.cpp">
+      <Filter>Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="StrTokenizer.cpp">
+      <Filter>Etc</Filter>
+    </ClCompile>
+    <ClCompile Include="Fileio.cpp">
+      <Filter>FileIO</Filter>
+    </ClCompile>
+    <ClCompile Include="Encryptor.cpp">
+      <Filter>Encryption</Filter>
+    </ClCompile>
+    <ClCompile Include="cConstLinkedList.cpp">
+      <Filter>STL</Filter>
+    </ClCompile>
+    <ClCompile Include="cLinkedList.cpp">
+      <Filter>STL</Filter>
+    </ClCompile>
+    <ClCompile Include="cLooseLinkedList.cpp">
+      <Filter>STL</Filter>
+    </ClCompile>
+    <ClCompile Include="PtrList.cpp">
+      <Filter>STL</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="IndexGenerator.lib">
+      <Filter>Etc</Filter>
+    </Library>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Readme.txt" />
+  </ItemGroup>
+</Project>

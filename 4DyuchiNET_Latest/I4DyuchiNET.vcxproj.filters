@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Memory">
+      <UniqueIdentifier>{404507ec-ee0e-48da-a672-f4a9d91a6b43}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main Process">
+      <UniqueIdentifier>{14f51d8f-52cf-44df-bd36-933df488287e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Debug">
+      <UniqueIdentifier>{b4cc610d-1b93-4893-9d44-35764ff155b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Component">
+      <UniqueIdentifier>{f2c84672-c734-4098-94ac-55ec45605b65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Network Base">
+      <UniqueIdentifier>{dffba7b5-0c09-4211-b1e5-449f1e684248}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="cpio">
+      <UniqueIdentifier>{af9896e4-f012-437d-805d-01f5e5c79b1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="etc">
+      <UniqueIdentifier>{57fd20c0-2b10-4741-8799-678fe9c5cb6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="confirm">
+      <UniqueIdentifier>{c6993bfc-fb6b-4584-a0b0-cbaeb31ef462}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dynamic_memory.cpp">
+      <Filter>Memory</Filter>
+    </ClCompile>
+    <ClCompile Include="memory_object.cpp">
+      <Filter>Memory</Filter>
+    </ClCompile>
+    <ClCompile Include="read_memory_handle.cpp">
+      <Filter>Memory</Filter>
+    </ClCompile>
+    <ClCompile Include="write_memory_handle.cpp">
+      <Filter>Memory</Filter>
+    </ClCompile>
+    <ClCompile Include="mainthread.cpp">
+      <Filter>Main Process</Filter>
+    </ClCompile>
+    <ClCompile Include="que.cpp">
+      <Filter>Main Process</Filter>
+    </ClCompile>
+    <ClCompile Include="quemanager.cpp">
+      <Filter>Main Process</Filter>
+    </ClCompile>
+    <ClCompile Include="switch_que.cpp">
+      <Filter>Main Process</Filter>
+    </ClCompile>
+    <ClCompile Include="timer.cpp">
+      <Filter>Main Process</Filter>
+    </ClCompile>
+    <ClCompile Include="exception.cpp">
+      <Filter>Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="log.cpp">
+      <Filter>Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="conetwork.cpp">
+      <Filter>Component</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Component</Filter>
+    </ClCompile>
+    <ClCompile Include="factory.cpp">
+      <Filter>Component</Filter>
+    </ClCompile>
+    <ClCompile Include="accept.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="connect.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="connect_que.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="connection.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="network.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="overlapped.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="overlapped_recv.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="overlapped_send.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="overlapped_udp.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="pre_connect.cpp">
+      <Filter>Network Base</Filter>
+    </ClCompile>
+    <ClCompile Include="cpio.cpp">
+      <Filter>cpio</Filter>
+    </ClCompile>
+    <ClCompile Include="collect_confirm_packet.cpp">
+      <Filter>confirm</Filter>
+    </ClCompile>
+    <ClCompile Include="confirm.cpp">
+      <Filter>confirm</Filter>
+    </ClCompile>
+    <ClCompile Include="create_index.cpp" />
+    <ClCompile Include="net_global.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="dynamic_memory.h">
+      <Filter>Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="memory_object.h">
+      <Filter>Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="read_memory_handle.h">
+      <Filter>Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="write_memory_handle.h">
+      <Filter>Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="mainthread.h">
+      <Filter>Main Process</Filter>
+    </ClInclude>
+    <ClInclude Include="que.h">
+      <Filter>Main Process</Filter>
+    </ClInclude>
+    <ClInclude Include="quemanager.h">
+      <Filter>Main Process</Filter>
+    </ClInclude>
+    <ClInclude Include="switch_que.h">
+      <Filter>Main Process</Filter>
+    </ClInclude>
+    <ClInclude Include="timer.h">
+      <Filter>Main Process</Filter>
+    </ClInclude>
+    <ClInclude Include="exception.h">
+      <Filter>Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="log.h">
+      <Filter>Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="conetwork.h">
+      <Filter>Component</Filter>
+    </ClInclude>
+    <ClInclude Include="factory.h">
+      <Filter>Component</Filter>
+    </ClInclude>
+    <ClInclude Include="accept.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="connect.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="connect_que.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="connection.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="network.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="overlapped.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="overlapped_recv.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="overlapped_send.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="overlapped_udp.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="pre_connect.h">
+      <Filter>Network Base</Filter>
+    </ClInclude>
+    <ClInclude Include="cpio.h">
+      <Filter>cpio</Filter>
+    </ClInclude>
+    <ClInclude Include="code_guid.h">
+      <Filter>etc</Filter>
+    </ClInclude>
+    <ClInclude Include="define.h">
+      <Filter>etc</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>etc</Filter>
+    </ClInclude>
+    <ClInclude Include="collect_confirm_packet.h">
+      <Filter>confirm</Filter>
+    </ClInclude>
+    <ClInclude Include="confirm.h">
+      <Filter>confirm</Filter>
+    </ClInclude>
+    <ClInclude Include="confirm_type.h">
+      <Filter>confirm</Filter>
+    </ClInclude>
+    <ClInclude Include="..\4DyuchiNET_Common\code_guid.h" />
+    <ClInclude Include="create_index.h" />
+    <ClInclude Include="..\4DyuchiNET_Common\icode.h" />
+    <ClInclude Include="..\4DyuchiNET_Common\inetwork.h" />
+    <ClInclude Include="..\4DyuchiNET_Common\INetwork_GUID.h" />
+    <ClInclude Include="..\4DyuchiNET_Common\net_define.h" />
+    <ClInclude Include="net_global.h" />
+    <ClInclude Include="..\4DyuchiNET_Common\stdafx.h" />
+    <ClInclude Include="..\4DyuchiNET_Common\typedef.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="I4DyuchiNET.def">
+      <Filter>Component</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ver.rc">
+      <Filter>etc</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

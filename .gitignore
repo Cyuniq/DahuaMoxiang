@@ -1,0 +1,80 @@
+# =========================
+# 项目说明
+# =========================
+# 本 .gitignore 用于 Mx_Code 单独上传 GitHub 的场景。
+# 排除：中间产物、升级遗留文件、本地用户配置、大型数据库文件以及 [Client]Launcher。
+
+# =========================
+# 排除独立子项目/目录
+# =========================
+# 启动器是 .NET 8 WinForms 项目，单独维护或从 Release 产物获取。
+# 方括号在 gitignore 中是字符类，需要转义。
+\[Client\]Launcher/
+
+# =========================
+# Visual Studio / IDE
+# =========================
+.vs/
+**/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ncb
+*.opendb
+*.VC.db
+*.aps
+*.sdf
+ipch/
+*.ipch
+
+# =========================
+# 编译中间产物
+# =========================
+# 项目内可能残留的本地输出目录
+**/Debug/
+**/Debug*/
+**/Release/
+**/Release*/
+**/x64/
+**/x86/
+**/obj/
+**/Obj/
+**/bin/
+**/Bin/
+
+# Build 日志与临时文件
+*.tlog/
+*.lastbuildstate
+*.Build.CppClean.log
+*.FileListAbsolute.txt
+*.recipe
+*.ilk
+*.map
+*.pch
+*.idb
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.res
+
+# =========================
+# 升级/迁移遗留文件
+# =========================
+# VS 项目升级报告与备份目录
+UpgradeLog*.htm
+UpgradeLog*.XML
+UpgradeLog*.xml
+_UpgradeReport_Files/
+Backup/
+Backup*/
+
+# =========================
+# 操作系统与编辑器
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini

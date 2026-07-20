@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{EED5EA3A-9E98-442A-94C9-BC90C29392AA}</ProjectGuid>
+    <RootNamespace>DS_RMTool</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(ProjectDir)..\\..\\Output\\Bin\Tools\DS_RMTool\\</OutDir>
+    <IntDir>..\..\Output\MonitoringMigration\DS_RMTool\Debug\</IntDir>
+    <TargetName>DS_RMTool</TargetName>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(ProjectDir)..\\..\\Output\\Bin\Tools\DS_RMTool\\</OutDir>
+    <IntDir>..\..\Output\MonitoringMigration\DS_RMTool\Release\</IntDir>
+    <TargetName>DS_RMTool</TargetName>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>.;..\[Lib]YHLibrary;..\[CC]Header;..\[CC]Ability;..\[CC]ServerModule;..\[CC]Quest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;_RMTOOL_;_FILE_BIN_;_CHINA_LOCAL_;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>$(IntDir)DS_RMTool.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ProgramDataBaseFileName>$(IntDir)</ProgramDataBaseFileName>
+      <BrowseInformation>true</BrowseInformation>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>Ws2_32.lib;..\..\Output\Lib\YHLibrary\YHLibrary.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(OutDir)DS_RMTool.exe</OutputFile>
+      <AdditionalLibraryDirectories>..\..\Output\Lib\YHLibrary;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>LIBC.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(IntDir)DS_RMTool.pdb</ProgramDatabaseFile>
+      <GenerateMapFile>true</GenerateMapFile>
+      <MapFileName>$(IntDir)DS_RMTool.map</MapFileName>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TargetEnvironment>Win32</TargetEnvironment>
+      <TypeLibraryName>$(IntDir)DS_RMTool.tlb</TypeLibraryName>
+      <HeaderFileName />
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0412</Culture>
+    </ResourceCompile>
+    <PostBuildEvent>
+      <Command>xcopy /Y /I "$(TargetPath)" "$(ProjectDir)..\..\Mx_Tools\\"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <AdditionalIncludeDirectories>.;..\[Lib]YHLibrary;..\[CC]Header;..\[CC]Ability;..\[CC]ServerModule;..\[CC]Quest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_RMTOOL_;_FILE_BIN_;_CHINA_LOCAL_;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;_WINSOCK_DEPRECATED_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeaderOutputFile>$(IntDir)DS_RMTool.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ProgramDataBaseFileName>$(IntDir)</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>Ws2_32.lib;..\..\Output\Lib\YHLibrary\YHLibrary.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(OutDir)DS_RMTool.exe</OutputFile>
+      <AdditionalLibraryDirectories>..\..\Output\Lib\YHLibrary;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <IgnoreSpecificDefaultLibraries>LIBC.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(IntDir)DS_RMTool.pdb</ProgramDatabaseFile>
+      <GenerateMapFile>true</GenerateMapFile>
+      <MapFileName>$(IntDir)DS_RMTool.map</MapFileName>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+      <SubSystem>Windows</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TargetEnvironment>Win32</TargetEnvironment>
+      <TypeLibraryName>$(IntDir)DS_RMTool.tlb</TypeLibraryName>
+      <HeaderFileName />
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0412</Culture>
+    </ResourceCompile>
+    <PostBuildEvent>
+      <Command>xcopy /Y /I "$(TargetPath)" "$(ProjectDir)..\..\Mx_Tools\\"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\[CC]Ability\AbilityCommonHeader.cpp" />
+    <ClCompile Include="..\[CC]Ability\AbilityInfo.cpp" />
+    <ClCompile Include="..\[CC]Header\CommonCalcFunc.cpp" />
+    <ClCompile Include="..\[CC]Header\TargetList\TargetData.cpp" />
+    <ClCompile Include="..\[CC]Header\TargetList\TargetList.cpp" />
+    <ClCompile Include="..\[CC]Header\TargetList\TargetListIterator.cpp" />
+    <ClCompile Include="..\[CC]Quest\QuestString.cpp" />
+    <ClCompile Include="..\[CC]ServerModule\CommonDBMsgParser.cpp" />
+    <ClCompile Include="AbilityDlg.cpp" />
+    <ClCompile Include="AdminInfo.cpp" />
+    <ClCompile Include="AdminDoc.cpp" />
+    <ClCompile Include="AdminFrm.cpp" />
+    <ClCompile Include="AdminView.cpp" />
+    <ClCompile Include="BaseDoc.cpp" />
+    <ClCompile Include="ChangeManager.cpp" />
+    <ClCompile Include="ChangeValue.cpp" />
+    <ClCompile Include="CharacterInfo.cpp" />
+    <ClCompile Include="CharacterDoc.cpp" />
+    <ClCompile Include="CharacterFrm.cpp" />
+    <ClCompile Include="CharacterView.cpp" />
+    <ClCompile Include="ChildFrm.cpp" />
+    <ClCompile Include="CommonRMControl.cpp" />
+    <ClCompile Include="DS_RMTool.cpp" />
+    <ClCompile Include="DS_RMToolDoc.cpp" />
+    <ClCompile Include="DS_RMToolView.cpp" />
+    <ClCompile Include="IpInfo.cpp" />
+    <ClCompile Include="ItemDlg.cpp" />
+    <ClCompile Include="ItemRecoverDlg.cpp" />
+    <ClCompile Include="LDPropSheet.cpp" />
+    <ClCompile Include="LogDoc.cpp" />
+    <ClCompile Include="LogEtcPage.cpp" />
+    <ClCompile Include="LogFrm.cpp" />
+    <ClCompile Include="LogOperDoc.cpp" />
+    <ClCompile Include="LogOperPage.cpp" />
+    <ClCompile Include="LogOperFrm.cpp" />
+    <ClCompile Include="LogOperView.cpp" />
+    <ClCompile Include="LogItemMoneyPage.cpp" />
+    <ClCompile Include="LogTotalPage.cpp" />
+    <ClCompile Include="LogView.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="MASInfoManager.cpp" />
+    <ClCompile Include="MHFile.cpp" />
+    <ClCompile Include="MugongDlg.cpp" />
+    <ClCompile Include="MunpaInfo.cpp" />
+    <ClCompile Include="MunpaDoc.cpp" />
+    <ClCompile Include="MunpaFrm.cpp" />
+    <ClCompile Include="MunpaView.cpp" />
+    <ClCompile Include="Operater.cpp" />
+    <ClCompile Include="PropertyList.cpp" />
+    <ClCompile Include="ProgressDlg.cpp" />
+    <ClCompile Include="QuestInfoDlg.cpp" />
+    <ClCompile Include="ResourceManager.cpp" />
+    <ClCompile Include="RMListCtrl.cpp" />
+    <ClCompile Include="RMNetwork.cpp" />
+    <ClCompile Include="SubQuestDlg.cpp" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="ViewerOptionDlg.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\[CC]Ability\AbilityCommonHeader.h" />
+    <ClInclude Include="..\[CC]Ability\AbilityInfo.h" />
+    <ClInclude Include="..\[CC]Header\AddableInfo.h" />
+    <ClInclude Include="..\[CC]Header\CommonCalcFunc.h" />
+    <ClInclude Include="..\[CC]Header\CommonDefine.h" />
+    <ClInclude Include="..\[CC]Header\CommonGameDefine.h" />
+    <ClInclude Include="..\[CC]Header\CommonGameStruct.h" />
+    <ClInclude Include="..\[CC]Header\CommonStruct.h" />
+    <ClInclude Include="..\[CC]Header\CommonStructMS.h" />
+    <ClInclude Include="..\[CC]Header\GameResourceStruct.h" />
+    <ClInclude Include="..\[CC]Header\Protocol.h" />
+    <ClInclude Include="..\[CC]Header\ServerGameStruct.h" />
+    <ClInclude Include="..\[CC]Header\TargetList\TargetData.h" />
+    <ClInclude Include="..\[CC]Header\TargetList\TargetList.h" />
+    <ClInclude Include="..\[CC]Header\TargetList\TargetListIterator.h" />
+    <ClInclude Include="..\[CC]Quest\QuestString.h" />
+    <ClInclude Include="..\[CC]ServerModule\CommonDBMsgParser.h" />
+    <ClInclude Include="AbilityDlg.h" />
+    <ClInclude Include="AdminDoc.h" />
+    <ClInclude Include="AdminFrm.h" />
+    <ClInclude Include="AdminView.h" />
+    <ClInclude Include="BaseDoc.h" />
+    <ClInclude Include="ChangeManager.h" />
+    <ClInclude Include="ChangeValue.h" />
+    <ClInclude Include="CharacterDoc.h" />
+    <ClInclude Include="CharacterFrm.h" />
+    <ClInclude Include="CharacterView.h" />
+    <ClInclude Include="ChildFrm.h" />
+    <ClInclude Include="CommonRMControl.h" />
+    <ClInclude Include="CommonToolDefine.h" />
+    <ClInclude Include="DS_RMTool.h" />
+    <ClInclude Include="DS_RMToolDoc.h" />
+    <ClInclude Include="DS_RMToolView.h" />
+    <ClInclude Include="ItemDlg.h" />
+    <ClInclude Include="LDPropSheet.h" />
+    <ClInclude Include="LogDoc.h" />
+    <ClInclude Include="LogFrm.h" />
+    <ClInclude Include="LogOperDoc.h" />
+    <ClInclude Include="LogOperFrm.h" />
+    <ClInclude Include="LogOperView.h" />
+    <ClInclude Include="LogView.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="MASInfoManager.h" />
+    <ClInclude Include="MHFile.h" />
+    <ClInclude Include="MugongDlg.h" />
+    <ClInclude Include="MunpaDoc.h" />
+    <ClInclude Include="MunpaFrm.h" />
+    <ClInclude Include="MunpaView.h" />
+    <ClInclude Include="Operater.h" />
+    <ClInclude Include="PropertyList.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="ResourceManager.h" />
+    <ClInclude Include="RMListCtrl.h" />
+    <ClInclude Include="RMNetwork.h" />
+    <ClInclude Include="StdAfx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="DS_RMTool.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

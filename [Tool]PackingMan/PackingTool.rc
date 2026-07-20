@@ -1,0 +1,160 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 陳珅逄 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\PackingTool.rc""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.kor\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+#endif    // 陳珅逄 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// 笢恅(怢俜) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHT)
+#ifdef _WIN32
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_TRADITIONAL
+#pragma code_page(950)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_PACKINGTOOL_DIALOG DIALOGEX 0, 0, 583, 415
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_MINIMIZEBOX | 
+    WS_MAXIMIZEBOX | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION 
+"PackingMan (Ver 20140325) Power By liuwei QQ:2608512920 Add GB2312 TO BIG5"
+
+FONT 10, "冼极", 400, 0, 0x86
+BEGIN
+    LTEXT           "當前文檔：",IDC_STATIC,13,0,49,8
+    LTEXT           "static",IDC_STATIC_CURFILE,131,0,449,8
+    GROUPBOX        "資訊",IDC_STATIC,13,7,113,407
+    LTEXT           "打開文檔：",IDC_STATIC,13,38,45,8
+    RTEXT           "static",IDC_STATIC_FILENUM,51,38,44,8
+    LISTBOX         IDC_LIST_FILE,13,52,106,356,LBS_NOINTEGRALHEIGHT | 
+                    LBS_WANTKEYBOARDINPUT | WS_VSCROLL | WS_HSCROLL
+    PUSHBUTTON      "New",IDC_BUTTON_NEW,43,20,36,15,NOT WS_TABSTOP
+    PUSHBUTTON      "DelAll",IDC_BUTTON_DELALL,83,20,36,15,NOT WS_TABSTOP
+    EDITTEXT        IDC_EDIT,127,62,453,352,ES_MULTILINE | ES_AUTOVSCROLL | 
+                    ES_AUTOHSCROLL | ES_WANTRETURN | WS_VSCROLL | WS_HSCROLL | 
+                    NOT WS_TABSTOP
+    GROUPBOX        "Txt",IDC_STATIC,127,17,85,39
+    PUSHBUTTON      "OpenTxt",IDC_BUTTON_OPEN,134,34,31,14,NOT WS_TABSTOP
+    PUSHBUTTON      "SaveToTxt",IDC_BUTTON_SAVE_TO_TXT,169,34,37,14,NOT 
+                    WS_TABSTOP
+    GROUPBOX        "Binary",IDC_STATIC,214,17,366,39
+    PUSHBUTTON      "OpenBin",IDC_BUTTON_OPEN_BIN,220,33,32,14,NOT 
+                    WS_TABSTOP
+    PUSHBUTTON      "Save",IDC_BUTTON_SAVE_BIN,257,33,33,14
+    PUSHBUTTON      "SaveAll",IDC_BUTTON_SAVE_TO_BIN,295,33,37,14,NOT 
+                    WS_TABSTOP
+    PUSHBUTTON      "SaveAs",IDC_BUTTON_SAVE_AS_BIN,337,33,36,14
+    PUSHBUTTON      "TOGB2312",IDC_ConvertGBK,379,33,39,14
+    PUSHBUTTON      "TOBIG5",IDC_TOBIG5,422,33,31,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_PACKINGTOOL_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 13
+        RIGHTMARGIN, 580
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 352
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // 笢恅(怢俜) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE 18, 1
+#pragma code_page(949)
+#endif //_WIN32
+#include "res\PackingTool.rc"  // non-Microsoft Visual C++ edited resources
+#include "l.kor\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
